@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #070b14;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .aegis-card {
+    @apply rounded-xl border border-navy-700/80 bg-navy-900/90 backdrop-blur-sm;
+  }
+  .aegis-card-hover {
+    @apply aegis-card transition-colors hover:border-navy-600;
+  }
+  .aegis-input {
+    @apply w-full rounded-lg border border-navy-700 bg-navy-950 px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:border-accent-blue focus:outline-none focus:ring-1 focus:ring-accent-blue;
+  }
+  .aegis-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:from-blue-500 hover:to-violet-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .aegis-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-navy-600 bg-navy-850 px-3.5 py-2 text-sm font-medium text-slate-200 transition hover:border-slate-500 hover:bg-navy-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070b14;
+}
+::-webkit-scrollbar-thumb {
+  background: #22304a;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #324463;
+}
+
+/* React Flow dark theme adjustments */
+.react-flow__controls button {
+  background-color: #101829 !important;
+  color: #cbd5e1 !important;
+  border-color: #22304a !important;
+}
+.react-flow__controls button:hover {
+  background-color: #162033 !important;
+}
+.react-flow__minimap {
+  background-color: #0b1120 !important;
+  border: 1px solid #22304a !important;
+  border-radius: 8px;
+}

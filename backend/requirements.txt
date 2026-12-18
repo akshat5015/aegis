@@ -1,0 +1,43 @@
+# Core API & Runtime
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+email-validator>=2.2.0
+python-multipart>=0.0.12
+httpx>=0.27.0
+python-dotenv>=1.0.1
+
+# Database & Migrations
+sqlalchemy>=2.0.35
+alembic>=1.14.0
+psycopg[binary]>=3.2.3
+pgvector>=0.3.5
+
+# Caching & Events
+redis>=5.2.0
+
+# Orchestration & Agents
+langgraph>=0.2.50
+langchain-core>=0.3.20
+
+# Security
+PyJWT>=2.9.0
+bcrypt>=4.2.0
+
+# Document Processing (RAG)
+pypdf>=5.0.0
+python-docx>=1.1.2
+
+# Numerical Analysis
+numpy>=2.0.0
+
+# Testing
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+
+# --- Optional Local AI Heavy Dependencies (install in requirements-local-ai.txt) ---
+# sentence-transformers>=3.3.0
+# transformers>=4.46.0
+# torch>=2.5.0
+# accelerate>=1.1.0

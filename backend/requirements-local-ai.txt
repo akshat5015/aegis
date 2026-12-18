@@ -1,0 +1,9 @@
+# Optional dependencies for local neural embeddings and Hugging Face Transformers inference.
+# Install with: pip install -r requirements-local-ai.txt
+# Note: Ollama users do NOT need transformers/torch unless using LLM_PROVIDER=transformers.
+# Sentence Transformers is used locally for neural embeddings (all-MiniLM-L6-v2, Apache 2.0).
+
+sentence-transformers>=3.3.0
+transformers>=4.46.0
+torch>=2.5.0
+accelerate>=1.1.0
