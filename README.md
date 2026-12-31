@@ -120,7 +120,7 @@ See [docs/llm_setup.md](docs/llm_setup.md) for Ollama, Transformers, and vLLM/ll
 
 ### 1. Clone & Configure Environment
 ```bash
-git clone <your-repo-url> aegis
+git clone https://github.com/akshat5015/aegis.git
 cd aegis
 cp .env.example .env
 ```
